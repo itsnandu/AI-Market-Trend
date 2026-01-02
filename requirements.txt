@@ -1,0 +1,16 @@
+google-genai
+python-dotenv
+groq
+nltk
+pandas
+openpyxl
+requests
+transformers
+numpy==1.26.4
+tensorflow==2.15.0
+tf-keras
+opencv-python
+torch
+pandas
+nltk
+scikit-learn
